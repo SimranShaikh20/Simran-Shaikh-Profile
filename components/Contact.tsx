@@ -60,7 +60,7 @@ const Contact: React.FC = () => {
                   </div>
                   <div>
                     <h5 className="text-xs font-bold text-gray-500 uppercase">Location</h5>
-                    <p className="text-white font-medium">Gujarat, India</p>
+                    <p className="text-white font-medium">Pune, Maharashtra, India</p>
                   </div>
                 </div>
               </div>

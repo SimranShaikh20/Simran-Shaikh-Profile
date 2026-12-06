@@ -7,7 +7,6 @@ import {
   Github,
   Info,
   Layers,
-  MessageCircle,
   RotateCcw,
   Sparkles,
   UserCheck,
@@ -22,7 +21,6 @@ import Projects from './components/Projects';
 import Achievements from './components/Achievements';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
-import AIChat from './components/AIChat';
 
 
 const BackgroundEffects = () => (
@@ -79,7 +77,6 @@ const App: React.FC = () => {
   const [activeRole, setActiveRole] = useState<Role | null>(null);
   const [isRoleModalOpen, setIsRoleModalOpen] = useState(false);
   const [isLoading, setIsLoading] = useState(true);
-  const [isChatOpen, setIsChatOpen] = useState(false);
 
   useEffect(() => {
     const timer = setTimeout(() => setIsLoading(false), 1200);
@@ -187,7 +184,7 @@ const App: React.FC = () => {
   return (
     <div className="min-h-screen selection:bg-purple-600/30 relative">
       <BackgroundEffects />
-      <Header onOpenChat={() => setIsChatOpen(true)} />
+      <Header />
       <main className="relative z-10 space-y-12 px-4 py-6 md:px-8">
         <Hero />
 
@@ -212,7 +209,6 @@ const App: React.FC = () => {
       </main>
 
       <Footer />
-      <AIChat isOpen={isChatOpen} setIsOpen={setIsChatOpen} />
 
       {activeRole && (
         <div className="fixed right-4 bottom-4 z-50 rounded-xl border border-white/15 bg-black/70 px-4 py-2 text-sm text-white backdrop-blur">

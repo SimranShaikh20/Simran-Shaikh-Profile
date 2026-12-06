@@ -23,56 +23,58 @@ const Hero: React.FC = () => {
 
   const handleDownloadResume = () => {
     const resumeText = `SIMRAN SHAIKH
-Email: shaikhsimran20.2003@gmail.com | Mobile: +91-9408-045-084
+Pune, Maharashtra, India | +91 94080 45084 | shaikhsimran20.2003@gmail.com
 LinkedIn: linkedin.com/in/simran-shaikh-39207a23b
 GitHub: github.com/SimranShaikh20
-Portfolio: simran-shaikh-protfolio.netlify.app
-LeetCode: leetcode.com/SimranShaikh20
+Portfolio: simran-shaikh-profile.vercel.app
 
 EDUCATION
 ─────────────────────────────────────────────────────────────
 Maharaja Sayajirao University (MSU), Vadodara, Gujarat
-B.E. Computer Science | CGPA: 8.21                    2023 - 2026
+B.E. Computer Science | GPA: 8.24/10.0                2023 - 2026
 
 Shri K.J. Polytechnic, Bharuch, Gujarat
-Diploma Computer Engineering | CGPA: 9.88              2020 - 2023
+Diploma Computer Engineering (University Rank 1) | GPA: 9.88/10.0     2020 - 2023
 
-TECHNICAL SKILLS
+WORK EXPERIENCE
 ─────────────────────────────────────────────────────────────
-Programming: Python, Java, C, SQL, JavaScript, Node.js
+AI/ML Engineer | Atlas Copco Group, Pune                      Jan 2026 - Present
+• Architected and shipped a production agentic classification system for trade compliance using a multi-agent Supervisor Agent over BM25 retrieval, Azure OpenAI, and a Neo4j knowledge graph for GRI disambiguation.
+• Designed a Python tool-calling agent with OAuth 2.0 authentication, orchestrating 10+ internal REST APIs to replace a 15-step manual workflow and cut onboarding time by 80%.
+• Owned an industrial defect-detection pipeline end-to-end using PyTorch (ResNet transfer learning, autoencoders) and Azure, achieving 80% accuracy to replace manual line inspection.
+• Engineered SQL-backed image data pipelines on Azure over 10,000+ samples, expanding training data 3x and lifting model accuracy by 15%.
 
-Databases: MySQL, MongoDB, PostgreSQL, Vector Databases (FAISS, Pinecone, Chroma)
-
-Generative AI/LLM/ML: LLaMA, Groq API, OpenAI API, RAG Pipelines, Prompt Engineering, LangChain, LangGraph, Multi-Agent Systems, Agent Orchestration, CNN/RNN, Supervised/Unsupervised Learning
-
-Cloud/DevOps: Google Cloud, Groq Cloud, CI/CD (GitHub Actions)
-
-Dev Tools: VS Code, Jupyter, Colab, Git, GitHub, Streamlit, Postman
-
-Coursework: Data Structures & Algorithms, Object Oriented Programming, Operation System, Computer Networks
-
-Soft Skills: Communication, Teamwork, Problem Solving, Adaptability, Agile Development
-
-EXPERIENCE
-─────────────────────────────────────────────────────────────
-Keshav Encon | Web Scraping Intern (Remote)     Jun 2024 - Feb 2025
-
-GirlScript Summer of Code (GSSoC Extended) | Open Source Contributor (Top 5% globally) (Remote)                       Oct 2024 - Nov 2024
+Web Scraping & AI Automation Intern | Keshav Encon (Remote)  Jun 2024 - Feb 2025
+• Designed and built 5+ production scraping pipelines using Scrapy, BeautifulSoup, Pandas, and PostgreSQL, processing 100,000+ records into structured datasets.
+• Implemented custom retry middleware for fault-tolerant data collection, containerized workflows with Docker, and scheduled CI/CD pipelines to cut manual effort by 60%.
 
 PROJECTS
 ─────────────────────────────────────────────────────────────
-Multi-Agent Customer Intelligence System (2025)
-Multi-Agent Code Review System (2025)
-SEO InsightHub (2025)
-Agentic Cold Email System (2024)
+Enterprise Knowledge Assistant - RAG Service with Eval Pipeline | Python, FastAPI, Qdrant, Docker
+• Hybrid retrieval (BM25 + dense), cross-encoder reranking, and enforced citations served via FastAPI.
+• 50-question golden-dataset eval harness; faithfulness improved from 0.71 to 0.89 and cost cut 40% via semantic caching.
 
-HONORS & RECOGNITION
+Multi-Tool AI Agent - Autonomous Task Executor | Python, FastAPI, Docker, Tool Calling
+• Plans and executes multi-step tasks across 5 tools with retry/backoff, max-step limits, and loop detection.
+• Guardrails (Pydantic validation, domain allowlisting, read-only SQL), per-step trace logging, and model routing that cut cost 35%.
+
+LLM Eval & Prompt Regression Platform | Python, FastAPI, PostgreSQL, Docker, GitHub Actions
+• Runs versioned prompt/model changes against a golden dataset and blocks regressions in CI.
+• LLM-as-judge scoring with human-review override and a Streamlit + PostgreSQL regression dashboard.
+
+SKILLS
 ─────────────────────────────────────────────────────────────
-🏆 Academic Excellence Award: 1st Rank Certificate
-🏆 3x Hackathon Winner
-🏆 Gen AI Academy Certification
-🏆 DSA Problem Solving: 200+ LeetCode
-🏆 Open Source Contributions: 50+ PRs`;
+Generative AI & Agents: LangChain, LangGraph, MCP, Multi-Agent Orchestration, Tool Calling, Prompt Engineering, Guardrails
+Retrieval & Knowledge: RAG, Embeddings, Semantic Search, BM25, Qdrant, ChromaDB, Pinecone, Neo4j, Knowledge Graphs, Retrieval Evaluation
+Languages & APIs: Python, SQL, OpenAI, Azure OpenAI, Anthropic Claude, Groq, REST, OAuth 2.0
+Backend, MLOps & Observability: FastAPI, Docker, Streamlit, MLflow, CI/CD, Azure, Google Cloud, Langfuse, LangSmith
+Machine Learning: PyTorch, CNNs, ResNet, Transfer Learning, Autoencoders, XGBoost, Feature Engineering, Model Evaluation
+
+PUBLICATIONS & RECOGNITION
+─────────────────────────────────────────────────────────────
+• "Casting Defect Detection Dataset (12-Class)" (CC BY-SA 4.0), Kaggle - 1.6K+ views, 220+ downloads.
+• 3x Hackathon Winner (Global Agent Hackathon 1st, Agentic Postgres Challenge 1st, Bhashathon IIT Bombay 2nd)
+• GTU Gen AI Academy (Google Cloud); Claude 101 & AI Fluency (Anthropic)`;
 
     const blob = new Blob([resumeText], { type: 'text/plain' });
     const url = URL.createObjectURL(blob);
